@@ -1,0 +1,14 @@
+D:\Programming\Project_C#\Project_C#\bin\Debug\net10.0\Project_C#.exe
+D:\Programming\Project_C#\Project_C#\bin\Debug\net10.0\Project_C#.deps.json
+D:\Programming\Project_C#\Project_C#\bin\Debug\net10.0\Project_C#.runtimeconfig.json
+D:\Programming\Project_C#\Project_C#\bin\Debug\net10.0\Project_C#.dll
+D:\Programming\Project_C#\Project_C#\bin\Debug\net10.0\Project_C#.pdb
+D:\Programming\Project_C#\Project_C#\obj\Debug\net10.0\Project_C#.GeneratedMSBuildEditorConfig.editorconfig
+D:\Programming\Project_C#\Project_C#\obj\Debug\net10.0\Project_C#.AssemblyInfoInputs.cache
+D:\Programming\Project_C#\Project_C#\obj\Debug\net10.0\Project_C#.AssemblyInfo.cs
+D:\Programming\Project_C#\Project_C#\obj\Debug\net10.0\Project_C#.csproj.CoreCompileInputs.cache
+D:\Programming\Project_C#\Project_C#\obj\Debug\net10.0\Project_C#.dll
+D:\Programming\Project_C#\Project_C#\obj\Debug\net10.0\refint\Project_C#.dll
+D:\Programming\Project_C#\Project_C#\obj\Debug\net10.0\Project_C#.pdb
+D:\Programming\Project_C#\Project_C#\obj\Debug\net10.0\Project_C#.genruntimeconfig.cache
+D:\Programming\Project_C#\Project_C#\obj\Debug\net10.0\ref\Project_C#.dll
