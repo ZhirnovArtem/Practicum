@@ -117,3 +117,7 @@
 ```powershell
 dotnet test --collect:"XPlat Code Coverage"
 powershell -ExecutionPolicy Bypass -File coverage.ps1
+
+## 7. Ссылка
+
+https://github.com/ZhirnovArtem/Practicum

@@ -105,3 +105,4 @@ D:\Programming\Project_C#\tests\obj\Debug\net10.0\tests.genruntimeconfig.cache
 D:\Programming\Project_C#\tests\obj\Debug\net10.0\ref\tests.dll
 D:\Programming\Project_C#\tests\bin\Debug\net10.0\examples\01.in
 D:\Programming\Project_C#\tests\bin\Debug\net10.0\examples\01.out
+D:\Programming\Project_C#\tests\obj\Debug\net10.0\tests.sourcelink.json

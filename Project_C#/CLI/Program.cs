@@ -16,7 +16,7 @@ namespace Dijkstra
         {
             CultureInfo.CurrentCulture = CultureInfo.InvariantCulture;
 
-            if (args.Length < 1)
+            if (args is [])
             {
                 output.WriteLine("USAGE: dijkstra <file>");
                 return 2;
@@ -28,14 +28,14 @@ namespace Dijkstra
             {
                 lines = File.ReadAllLines(pathFile);
             }
-            catch (Exception ex)
+            catch
             {
                 output.WriteLine("ERROR: cannot read file");
                 return 1;
             }
 
             int lineIdx = 0;
-            string ReadNonEmpty()
+            string? ReadNonEmpty()
             {
                 while (lineIdx < lines.Length)
                 {
@@ -45,21 +45,22 @@ namespace Dijkstra
                 return null;
             }
 
-            string header = ReadNonEmpty();
-            if (header == null)
+            string? header = ReadNonEmpty();
+            if (header is null)
             {
                 output.WriteLine("ERROR: bad header");
                 return 1;
             }
 
-            string[] ht = header.Split(new[] { ' ', '\t' }, StringSplitOptions.RemoveEmptyEntries);
-            if (ht.Length != 4 ||
-                !int.TryParse(ht[0], NumberStyles.Integer, CultureInfo.InvariantCulture, out int n) ||
-                !int.TryParse(ht[1], NumberStyles.Integer, CultureInfo.InvariantCulture, out int m) ||
-                !int.TryParse(ht[2], NumberStyles.Integer, CultureInfo.InvariantCulture, out int s) ||
-                !int.TryParse(ht[3], NumberStyles.Integer, CultureInfo.InvariantCulture, out int t) ||
-                n < 1 || n > DijGraph.MaxN || m < 0 ||
-                s < 1 || s > n || t < 1 || t > n)
+            string[] ht = header.Split([' ', '\t'], StringSplitOptions.RemoveEmptyEntries);
+            if (ht is not [var nStr, var mStr, var sStr, var tStr] ||
+                !int.TryParse(nStr, NumberStyles.Integer, CultureInfo.InvariantCulture, out int n) ||
+                !int.TryParse(mStr, NumberStyles.Integer, CultureInfo.InvariantCulture, out int m) ||
+                !int.TryParse(sStr, NumberStyles.Integer, CultureInfo.InvariantCulture, out int s) ||
+                !int.TryParse(tStr, NumberStyles.Integer, CultureInfo.InvariantCulture, out int t) ||
+                n is < 1 or > DijGraph.MaxN || m < 0 ||
+                s is < 1 or > int.MaxValue || s > n ||
+                t is < 1 || t > n)
             {
                 output.WriteLine("ERROR: bad header");
                 return 1;
@@ -76,14 +77,14 @@ namespace Dijkstra
             {
                 for (int k = 1; k <= m; k++)
                 {
-                    string line = ReadNonEmpty();
-                    if (line == null)
+                    string? line = ReadNonEmpty();
+                    if (line is null)
                     {
                         output.WriteLine("ERROR: not enough edges");
                         return 1;
                     }
 
-                    string[] et = line.Split(new[] { ' ', '\t' }, StringSplitOptions.RemoveEmptyEntries);
+                    string[] et = line.Split([' ', '\t'], StringSplitOptions.RemoveEmptyEntries);
                     if (et.Length < 3)
                     {
                         output.WriteLine("ERROR: not enough edges");
@@ -98,12 +99,14 @@ namespace Dijkstra
                         return 1;
                     }
 
-                    if (u < 1 || u > n || v < 1 || v > n)
+                    if (u is < 1 or > int.MaxValue || u > n ||
+                        v is < 1 or > int.MaxValue || v > n)
                     {
                         output.WriteLine($"ERROR: vertex out of range in edge {k}");
                         return 1;
                     }
-                    if (w < 0)
+
+                    if (w is < 0)
                     {
                         output.WriteLine($"ERROR: negative weight in edge {k}");
                         return 1;

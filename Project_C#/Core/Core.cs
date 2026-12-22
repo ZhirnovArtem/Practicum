@@ -12,28 +12,23 @@ namespace Dijkstra
         OutOfMemory
     }
 
-    /// <summary>Исключения ядра с текстами из ТЗ.</summary>
-    public class DijException : Exception
-    {
-        public DijException(string message) : base(message) { }
-    }
+    public class DijException(string message) : Exception(message);
 
-    /// <summary>Граф: матрица смежности n×n в одном блоке памяти.</summary>
     public sealed class DijGraph : IDisposable
     {
         public int N { get; private set; }
-        internal long[] W { get; private set; } // W[u*N + v], -1 = нет ребра
+        internal long[]? W { get; private set; } 
 
         public const long MaxWeight = 1_000_000L;
         public const int MaxN = 1000;
 
         public DijStatus Init(int n)
         {
-            if (n < 1 || n > MaxN) return DijStatus.BadN;
+            if (n is < 1 or > MaxN) return DijStatus.BadN;
 
             N = n;
             W = new long[(long)n * n];
-            for (int i = 0; i < W.Length; i++) W[i] = -1;
+            Array.Fill(W, -1L);
             return DijStatus.Ok;
         }
 
@@ -45,31 +40,40 @@ namespace Dijkstra
 
         public DijStatus AddEdge(int u, int v, long w)
         {
-            if (W == null) return DijStatus.NullArg;
-            if (u < 0 || u >= N || v < 0 || v >= N) return DijStatus.VertexOutOfRange;
-            if (w < 0 || w > MaxWeight) return DijStatus.WeightOutOfRange;
+            if (W is null) return DijStatus.NullArg;
 
-            if (u == v) return DijStatus.Ok; // петли игнорируются
+            DijStatus st = ValidateEdge(u, v, w);
+            if (st != DijStatus.Ok) return st;
+            if (u == v) return DijStatus.Ok; 
 
             long idx = (long)u * N + v;
-            if (W[idx] == -1 || w < W[idx]) W[idx] = w; // кратные: минимальное
+            if (W[idx] == -1 || w < W[idx]) W[idx] = w; 
             return DijStatus.Ok;
         }
 
-        /// <summary>Добавить ребро или бросить исключение с текстом из ТЗ.</summary>
         public void AddEdgeOrThrow(int u, int v, long w)
         {
-            if (W == null) throw new DijException("graph not initialized");
-            if (u < 0 || u >= N || v < 0 || v >= N)
-                throw new DijException("vertex out of range");
-            if (w < 0)
-                throw new DijException("negative weight");
-            if (w > MaxWeight)
-                throw new DijException("weight out of range");
+            if (W is null) throw new DijException("graph not initialized");
+
+            DijStatus st = ValidateEdge(u, v, w);
+            switch (st)
+            {
+                case DijStatus.VertexOutOfRange:
+                    throw new DijException("vertex out of range");
+                case DijStatus.WeightOutOfRange:
+                    throw new DijException(w < 0 ? "negative weight" : "weight out of range");
+            }
 
             if (u == v) return;
             long idx = (long)u * N + v;
             if (W[idx] == -1 || w < W[idx]) W[idx] = w;
+        }
+
+        private DijStatus ValidateEdge(int u, int v, long w)
+        {
+            if (u < 0 || u >= N || v < 0 || v >= N) return DijStatus.VertexOutOfRange;
+            if (w is < 0 or > MaxWeight) return DijStatus.WeightOutOfRange;
+            return DijStatus.Ok;
         }
     }
 
@@ -77,29 +81,29 @@ namespace Dijkstra
     {
         public const long Inf = long.MaxValue;
 
-        /// <summary>Алгоритм Дейкстры O(n²) без кучи.</summary>
         public static DijStatus Run(DijGraph g, int s, long[] dist, int[] prev)
         {
-            if (g == null || g.W == null || dist == null) return DijStatus.NullArg;
+            ArgumentNullException.ThrowIfNull(g);
+            if (g.W is null || dist is null) return DijStatus.NullArg;
+
             int n = g.N;
-            if (s < 0 || s >= n) return DijStatus.VertexOutOfRange;
+            if (s is < 0 || s >= n) return DijStatus.VertexOutOfRange; 
             if (dist.Length < n) return DijStatus.NullArg;
 
-            bool[] used = new bool[n];
-            for (int i = 0; i < n; i++)
-            {
-                dist[i] = Inf;
-                if (prev != null && i < prev.Length) prev[i] = -1;
-                used[i] = false;
-            }
+            Span<bool> used = n <= 1024 ? stackalloc bool[n] : new bool[n];
+            used.Clear();
+
+            dist.AsSpan(0, n).Fill(Inf);
+            if (prev is not null && prev.Length >= n) prev.AsSpan(0, n).Fill(-1);
             dist[s] = 0;
+
+            long[] w = g.W; 
 
             for (int iter = 0; iter < n; iter++)
             {
                 int best = -1;
                 long bestd = Inf;
 
-                // выбор: минимальный dist, при равенстве — меньший номер
                 for (int i = 0; i < n; i++)
                 {
                     if (!used[i] && dist[i] < bestd)
@@ -113,27 +117,29 @@ namespace Dijkstra
                 used[best] = true;
 
                 long rowBase = (long)best * n;
+                ReadOnlySpan<long> row = w.AsSpan((int)rowBase, n);
                 for (int i = 0; i < n; i++)
                 {
-                    long wv = g.W[rowBase + i];
+                    long wv = row[i];
                     if (wv == -1 || used[i]) continue;
-                    if (dist[best] > Inf - wv) continue; // защита от переполнения
+                    if (dist[best] > Inf - wv) continue; 
                     long nd = dist[best] + wv;
-                    if (nd < dist[i]) // строгое <
+                    if (nd < dist[i]) 
                     {
                         dist[i] = nd;
-                        if (prev != null && i < prev.Length) prev[i] = best;
+                        if (prev is not null && i < prev.Length) prev[i] = best;
                     }
                 }
             }
             return DijStatus.Ok;
         }
 
-        /// <summary>Восстановление пути s → t. Возвращает длину или 0.</summary>
         public static int Path(int[] prev, int n, int s, int t, int[] path)
         {
-            if (prev == null || path == null) return 0;
-            if (n < 1 || s < 0 || s >= n || t < 0 || t >= n) return 0;
+            ArgumentNullException.ThrowIfNull(prev);
+            ArgumentNullException.ThrowIfNull(path);
+
+            if (n is < 1 || s < 0 || s >= n || t < 0 || t >= n) return 0;
 
             if (s == t)
             {
@@ -146,10 +152,10 @@ namespace Dijkstra
             while (cur != -1 && cur != s)
             {
                 len++;
-                if (len > n) return 0; // защита от цикла
+                if (len > n) return 0; 
                 cur = prev[cur];
             }
-            if (cur != s) return 0; // недостижима
+            if (cur != s) return 0; 
 
             len = 0;
             cur = t;

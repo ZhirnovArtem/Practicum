@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang='en'>
+<head>
+<meta charset='utf-8' />
+<title>Benchmarks.DijkstraBenchmarks-20261222-173747</title>
+
+<style type="text/css">
+	table { border-collapse: collapse; display: block; width: 100%; overflow: auto; }
+	td, th { padding: 6px 13px; border: 1px solid #ddd; text-align: right; }
+	tr { background-color: #fff; border-top: 1px solid #ccc; }
+	tr:nth-child(even) { background: #f8f8f8; }
+</style>
+</head>
+<body>
+<pre><code>
+BenchmarkDotNet v0.14.0, Windows 10 (10.0.19045.6456/22H2/2022Update)
+AMD Ryzen 5 6600H with Radeon Graphics, 1 CPU, 12 logical and 6 physical cores
+.NET SDK 10.0.402
+  [Host]   : .NET 10.0.13 (10.0.1326.50504), X64 RyuJIT AVX2
+  ShortRun : .NET 10.0.13 (10.0.1326.50504), X64 RyuJIT AVX2
+</code></pre>
+<pre><code>Job=ShortRun  IterationCount=3  LaunchCount=1  
+WarmupCount=3  
+</code></pre>
+
+<table>
+<thead><tr><th>Method</th><th>N</th><th>Mean </th><th>Error</th><th>StdDev</th><th>Gen0</th><th>Gen1</th><th>Gen2</th><th>Allocated</th>
+</tr>
+</thead><tbody><tr><td>BuildGraph</td><td>100</td><td>15.87 &mu;s</td><td>29.58 &mu;s</td><td>1.621 &mu;s</td><td>9.5215</td><td>-</td><td>-</td><td>78.18 KB</td>
+</tr><tr><td>RunDijkstra</td><td>100</td><td>20.05 &mu;s</td><td>25.45 &mu;s</td><td>1.395 &mu;s</td><td>0.1221</td><td>-</td><td>-</td><td>1.22 KB</td>
+</tr><tr><td>BuildGraph</td><td>300</td><td>409.23 &mu;s</td><td>620.37 &mu;s</td><td>34.004 &mu;s</td><td>199.2188</td><td>199.2188</td><td>199.2188</td><td>703.25 KB</td>
+</tr><tr><td>RunDijkstra</td><td>300</td><td>198.82 &mu;s</td><td>580.34 &mu;s</td><td>31.810 &mu;s</td><td>0.2441</td><td>-</td><td>-</td><td>3.56 KB</td>
+</tr><tr><td>BuildGraph</td><td>1000</td><td>5,695.73 &mu;s</td><td>4,406.94 &mu;s</td><td>241.559 &mu;s</td><td>968.7500</td><td>968.7500</td><td>968.7500</td><td>7812.87 KB</td>
+</tr><tr><td>RunDijkstra</td><td>1000</td><td>4,958.64 &mu;s</td><td>9,703.38 &mu;s</td><td>531.875 &mu;s</td><td>-</td><td>-</td><td>-</td><td>11.77 KB</td>
+</tr></tbody></table>
+</body>
+</html>

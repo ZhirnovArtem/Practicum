@@ -12,3 +12,4 @@ D:\Programming\Project_C#\Project_C#\obj\Debug\net10.0\refint\Project_C#.dll
 D:\Programming\Project_C#\Project_C#\obj\Debug\net10.0\Project_C#.pdb
 D:\Programming\Project_C#\Project_C#\obj\Debug\net10.0\Project_C#.genruntimeconfig.cache
 D:\Programming\Project_C#\Project_C#\obj\Debug\net10.0\ref\Project_C#.dll
+D:\Programming\Project_C#\Project_C#\obj\Debug\net10.0\Project_C#.sourcelink.json
