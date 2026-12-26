@@ -1,5 +1,6 @@
 <Solution>
   <Project Path="Marks/Marks.csproj" Id="e3bc6688-8ea2-4d82-974d-c0f64efd72ab" />
+  <Project Path="Mobile/Mobile.csproj" Id="74e1edbd-42c9-452e-a8af-3b2d5da54bc0" />
   <Project Path="Project_C#/Project_C#.csproj" />
   <Project Path="tests/tests.csproj" Id="7f18a909-24f9-4d9e-9f40-ebc2843832f2" />
 </Solution>

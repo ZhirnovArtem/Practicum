@@ -1,46 +1,134 @@
 {
   "Version": 1,
-  "WorkspaceRootPath": "D:\\Programming\\Project_C#\\",
+  "WorkspaceRootPath": "D:\\Programming\\Practicum\\",
   "Documents": [
     {
-      "AbsoluteMoniker": "D:0:0:{E3BC6688-8EA2-4D82-974D-C0F64EFD72AB}|Marks\\Marks.csproj|d:\\programming\\project_c#\\marks\\marks.md||{EFC0BB08-EA7D-40C6-A696-C870411A895B}",
-      "RelativeMoniker": "D:0:0:{E3BC6688-8EA2-4D82-974D-C0F64EFD72AB}|Marks\\Marks.csproj|solutionrelative:marks\\marks.md||{EFC0BB08-EA7D-40C6-A696-C870411A895B}"
+      "AbsoluteMoniker": "D:0:0:{74E1EDBD-42C9-452E-A8AF-3B2D5DA54BC0}|Mobile\\Mobile.csproj|d:\\programming\\practicum\\mobile\\pages\\historypage.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{74E1EDBD-42C9-452E-A8AF-3B2D5DA54BC0}|Mobile\\Mobile.csproj|solutionrelative:mobile\\pages\\historypage.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{220390DE-C08E-CADF-8062-437418679194}|Project_C#\\Project_C#.csproj|d:\\programming\\project_c#\\project_c#\\cli\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{220390DE-C08E-CADF-8062-437418679194}|Project_C#\\Project_C#.csproj|solutionrelative:project_c#\\cli\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+      "AbsoluteMoniker": "D:0:0:{74E1EDBD-42C9-452E-A8AF-3B2D5DA54BC0}|Mobile\\Mobile.csproj|d:\\programming\\practicum\\mobile\\pages\\calcpage.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{74E1EDBD-42C9-452E-A8AF-3B2D5DA54BC0}|Mobile\\Mobile.csproj|solutionrelative:mobile\\pages\\calcpage.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{220390DE-C08E-CADF-8062-437418679194}|Project_C#\\Project_C#.csproj|d:\\programming\\project_c#\\project_c#\\core\\core.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "AbsoluteMoniker": "D:0:0:{74E1EDBD-42C9-452E-A8AF-3B2D5DA54BC0}|Mobile\\Mobile.csproj|d:\\programming\\practicum\\mobile\\pages\\aboutpage.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{74E1EDBD-42C9-452E-A8AF-3B2D5DA54BC0}|Mobile\\Mobile.csproj|solutionrelative:mobile\\pages\\aboutpage.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{74E1EDBD-42C9-452E-A8AF-3B2D5DA54BC0}|Mobile\\Mobile.csproj|d:\\programming\\practicum\\mobile\\appshell.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{74E1EDBD-42C9-452E-A8AF-3B2D5DA54BC0}|Mobile\\Mobile.csproj|solutionrelative:mobile\\appshell.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{74E1EDBD-42C9-452E-A8AF-3B2D5DA54BC0}|Mobile\\Mobile.csproj|d:\\programming\\practicum\\mobile\\appshell.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{74E1EDBD-42C9-452E-A8AF-3B2D5DA54BC0}|Mobile\\Mobile.csproj|solutionrelative:mobile\\appshell.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{74E1EDBD-42C9-452E-A8AF-3B2D5DA54BC0}|Mobile\\Mobile.csproj|d:\\programming\\practicum\\mobile\\app.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{74E1EDBD-42C9-452E-A8AF-3B2D5DA54BC0}|Mobile\\Mobile.csproj|solutionrelative:mobile\\app.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{74E1EDBD-42C9-452E-A8AF-3B2D5DA54BC0}|Mobile\\Mobile.csproj|d:\\programming\\practicum\\mobile\\app.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{74E1EDBD-42C9-452E-A8AF-3B2D5DA54BC0}|Mobile\\Mobile.csproj|solutionrelative:mobile\\app.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{74E1EDBD-42C9-452E-A8AF-3B2D5DA54BC0}|Mobile\\Mobile.csproj|d:\\programming\\practicum\\mobile\\mauiprogram.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{74E1EDBD-42C9-452E-A8AF-3B2D5DA54BC0}|Mobile\\Mobile.csproj|solutionrelative:mobile\\mauiprogram.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{74E1EDBD-42C9-452E-A8AF-3B2D5DA54BC0}|Mobile\\Mobile.csproj|d:\\programming\\practicum\\mobile\\pages\\aboutpage.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{74E1EDBD-42C9-452E-A8AF-3B2D5DA54BC0}|Mobile\\Mobile.csproj|solutionrelative:mobile\\pages\\aboutpage.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{74E1EDBD-42C9-452E-A8AF-3B2D5DA54BC0}|Mobile\\Mobile.csproj|d:\\programming\\practicum\\mobile\\pages\\historypage.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{74E1EDBD-42C9-452E-A8AF-3B2D5DA54BC0}|Mobile\\Mobile.csproj|solutionrelative:mobile\\pages\\historypage.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{74E1EDBD-42C9-452E-A8AF-3B2D5DA54BC0}|Mobile\\Mobile.csproj|d:\\programming\\practicum\\mobile\\pages\\calcpage.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{74E1EDBD-42C9-452E-A8AF-3B2D5DA54BC0}|Mobile\\Mobile.csproj|solutionrelative:mobile\\pages\\calcpage.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{74E1EDBD-42C9-452E-A8AF-3B2D5DA54BC0}|Mobile\\Mobile.csproj|d:\\programming\\practicum\\mobile\\mobile.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
+      "RelativeMoniker": "D:0:0:{74E1EDBD-42C9-452E-A8AF-3B2D5DA54BC0}|Mobile\\Mobile.csproj|solutionrelative:mobile\\mobile.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{74E1EDBD-42C9-452E-A8AF-3B2D5DA54BC0}|Mobile\\Mobile.csproj|d:\\programming\\practicum\\mobile\\viewsmodels\\aboutviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{74E1EDBD-42C9-452E-A8AF-3B2D5DA54BC0}|Mobile\\Mobile.csproj|solutionrelative:mobile\\viewsmodels\\aboutviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{74E1EDBD-42C9-452E-A8AF-3B2D5DA54BC0}|Mobile\\Mobile.csproj|d:\\programming\\practicum\\mobile\\viewsmodels\\dijkstraviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{74E1EDBD-42C9-452E-A8AF-3B2D5DA54BC0}|Mobile\\Mobile.csproj|solutionrelative:mobile\\viewsmodels\\dijkstraviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{74E1EDBD-42C9-452E-A8AF-3B2D5DA54BC0}|Mobile\\Mobile.csproj|d:\\programming\\practicum\\mobile\\viewsmodels\\historyviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{74E1EDBD-42C9-452E-A8AF-3B2D5DA54BC0}|Mobile\\Mobile.csproj|solutionrelative:mobile\\viewsmodels\\historyviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{74E1EDBD-42C9-452E-A8AF-3B2D5DA54BC0}|Mobile\\Mobile.csproj|d:\\programming\\practicum\\mobile\\models\\ifileselector.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{74E1EDBD-42C9-452E-A8AF-3B2D5DA54BC0}|Mobile\\Mobile.csproj|solutionrelative:mobile\\models\\ifileselector.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{74E1EDBD-42C9-452E-A8AF-3B2D5DA54BC0}|Mobile\\Mobile.csproj|d:\\programming\\practicum\\mobile\\models\\historystore.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{74E1EDBD-42C9-452E-A8AF-3B2D5DA54BC0}|Mobile\\Mobile.csproj|solutionrelative:mobile\\models\\historystore.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{74E1EDBD-42C9-452E-A8AF-3B2D5DA54BC0}|Mobile\\Mobile.csproj|d:\\programming\\practicum\\mobile\\viewsmodels\\mauifileselector.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{74E1EDBD-42C9-452E-A8AF-3B2D5DA54BC0}|Mobile\\Mobile.csproj|solutionrelative:mobile\\viewsmodels\\mauifileselector.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{74E1EDBD-42C9-452E-A8AF-3B2D5DA54BC0}|Mobile\\Mobile.csproj|d:\\programming\\practicum\\mobile\\models\\mauimessagebox.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{74E1EDBD-42C9-452E-A8AF-3B2D5DA54BC0}|Mobile\\Mobile.csproj|solutionrelative:mobile\\models\\mauimessagebox.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{74E1EDBD-42C9-452E-A8AF-3B2D5DA54BC0}|Mobile\\Mobile.csproj|d:\\programming\\practicum\\mobile\\models\\imessagebox.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{74E1EDBD-42C9-452E-A8AF-3B2D5DA54BC0}|Mobile\\Mobile.csproj|solutionrelative:mobile\\models\\imessagebox.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{74E1EDBD-42C9-452E-A8AF-3B2D5DA54BC0}|Mobile\\Mobile.csproj|d:\\programming\\practicum\\mobile\\models\\historyitem.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{74E1EDBD-42C9-452E-A8AF-3B2D5DA54BC0}|Mobile\\Mobile.csproj|solutionrelative:mobile\\models\\historyitem.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{74E1EDBD-42C9-452E-A8AF-3B2D5DA54BC0}|Mobile\\Mobile.csproj|d:\\programming\\practicum\\mobile\\models\\graphparser.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{74E1EDBD-42C9-452E-A8AF-3B2D5DA54BC0}|Mobile\\Mobile.csproj|solutionrelative:mobile\\models\\graphparser.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{220390DE-C08E-CADF-8062-437418679194}|Project_C#\\Project_C#.csproj|d:\\programming\\practicum\\project_c#\\core\\core.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{220390DE-C08E-CADF-8062-437418679194}|Project_C#\\Project_C#.csproj|solutionrelative:project_c#\\core\\core.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{E3BC6688-8EA2-4D82-974D-C0F64EFD72AB}|Marks\\Marks.csproj|d:\\programming\\project_c#\\marks\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "AbsoluteMoniker": "D:0:0:{220390DE-C08E-CADF-8062-437418679194}|Project_C#\\Project_C#.csproj|d:\\programming\\practicum\\project_c#\\project_c#.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
+      "RelativeMoniker": "D:0:0:{220390DE-C08E-CADF-8062-437418679194}|Project_C#\\Project_C#.csproj|solutionrelative:project_c#\\project_c#.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E3BC6688-8EA2-4D82-974D-C0F64EFD72AB}|Marks\\Marks.csproj|d:\\programming\\practicum\\marks\\marks.md||{EFC0BB08-EA7D-40C6-A696-C870411A895B}",
+      "RelativeMoniker": "D:0:0:{E3BC6688-8EA2-4D82-974D-C0F64EFD72AB}|Marks\\Marks.csproj|solutionrelative:marks\\marks.md||{EFC0BB08-EA7D-40C6-A696-C870411A895B}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{220390DE-C08E-CADF-8062-437418679194}|Project_C#\\Project_C#.csproj|d:\\programming\\practicum\\project_c#\\cli\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{220390DE-C08E-CADF-8062-437418679194}|Project_C#\\Project_C#.csproj|solutionrelative:project_c#\\cli\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E3BC6688-8EA2-4D82-974D-C0F64EFD72AB}|Marks\\Marks.csproj|d:\\programming\\practicum\\marks\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{E3BC6688-8EA2-4D82-974D-C0F64EFD72AB}|Marks\\Marks.csproj|solutionrelative:marks\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{E3BC6688-8EA2-4D82-974D-C0F64EFD72AB}|Marks\\Marks.csproj|d:\\programming\\project_c#\\marks\\dijkstramarks.cs.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "AbsoluteMoniker": "D:0:0:{E3BC6688-8EA2-4D82-974D-C0F64EFD72AB}|Marks\\Marks.csproj|d:\\programming\\practicum\\marks\\dijkstramarks.cs.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{E3BC6688-8EA2-4D82-974D-C0F64EFD72AB}|Marks\\Marks.csproj|solutionrelative:marks\\dijkstramarks.cs.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{7F18A909-24F9-4D9E-9F40-EBC2843832F2}|tests\\tests.csproj|d:\\programming\\project_c#\\tests\\readme.md||{EFC0BB08-EA7D-40C6-A696-C870411A895B}",
+      "AbsoluteMoniker": "D:0:0:{7F18A909-24F9-4D9E-9F40-EBC2843832F2}|tests\\tests.csproj|d:\\programming\\practicum\\tests\\readme.md||{EFC0BB08-EA7D-40C6-A696-C870411A895B}",
       "RelativeMoniker": "D:0:0:{7F18A909-24F9-4D9E-9F40-EBC2843832F2}|tests\\tests.csproj|solutionrelative:tests\\readme.md||{EFC0BB08-EA7D-40C6-A696-C870411A895B}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{7F18A909-24F9-4D9E-9F40-EBC2843832F2}|tests\\tests.csproj|d:\\programming\\project_c#\\tests\\clitests.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "AbsoluteMoniker": "D:0:0:{7F18A909-24F9-4D9E-9F40-EBC2843832F2}|tests\\tests.csproj|d:\\programming\\practicum\\tests\\clitests.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{7F18A909-24F9-4D9E-9F40-EBC2843832F2}|tests\\tests.csproj|solutionrelative:tests\\clitests.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{7F18A909-24F9-4D9E-9F40-EBC2843832F2}|tests\\tests.csproj|d:\\programming\\project_c#\\tests\\dijkstratests.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "AbsoluteMoniker": "D:0:0:{7F18A909-24F9-4D9E-9F40-EBC2843832F2}|tests\\tests.csproj|d:\\programming\\practicum\\tests\\dijkstratests.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{7F18A909-24F9-4D9E-9F40-EBC2843832F2}|tests\\tests.csproj|solutionrelative:tests\\dijkstratests.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{220390DE-C08E-CADF-8062-437418679194}|Project_C#\\Project_C#.csproj|d:\\programming\\project_c#\\project_c#\\readme.md||{EFC0BB08-EA7D-40C6-A696-C870411A895B}",
+      "AbsoluteMoniker": "D:0:0:{220390DE-C08E-CADF-8062-437418679194}|Project_C#\\Project_C#.csproj|d:\\programming\\practicum\\project_c#\\readme.md||{EFC0BB08-EA7D-40C6-A696-C870411A895B}",
       "RelativeMoniker": "D:0:0:{220390DE-C08E-CADF-8062-437418679194}|Project_C#\\Project_C#.csproj|solutionrelative:project_c#\\readme.md||{EFC0BB08-EA7D-40C6-A696-C870411A895B}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{220390DE-C08E-CADF-8062-437418679194}|Project_C#\\Project_C#.csproj|d:\\programming\\project_c#\\project_c#\\project_c#.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
-      "RelativeMoniker": "D:0:0:{220390DE-C08E-CADF-8062-437418679194}|Project_C#\\Project_C#.csproj|solutionrelative:project_c#\\project_c#.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
     }
   ],
   "DocumentGroupContainers": [
@@ -50,133 +138,423 @@
       "DocumentGroups": [
         {
           "DockedWidth": 200,
-          "SelectedChildIndex": 0,
+          "SelectedChildIndex": 8,
           "Children": [
             {
               "$type": "Document",
-              "DocumentIndex": 0,
-              "Title": "Marks.md",
-              "DocumentMoniker": "D:\\Programming\\Project_C#\\Marks\\Marks.md",
-              "RelativeDocumentMoniker": "Marks\\Marks.md",
-              "ToolTip": "D:\\Programming\\Project_C#\\Marks\\Marks.md",
-              "RelativeToolTip": "Marks\\Marks.md",
-              "ViewState": "AgIAAB8AAAAAAAAAAAAswCUAAAAkAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001818|",
-              "WhenOpened": "2026-12-22T14:40:01.902Z",
-              "EditorCaption": ""
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 1,
-              "Title": "Program.cs",
-              "DocumentMoniker": "D:\\Programming\\Project_C#\\Project_C#\\CLI\\Program.cs",
-              "RelativeDocumentMoniker": "Project_C#\\CLI\\Program.cs",
-              "ToolTip": "D:\\Programming\\Project_C#\\Project_C#\\CLI\\Program.cs",
-              "RelativeToolTip": "Project_C#\\CLI\\Program.cs",
-              "ViewState": "AgIAAAMAAAAAAAAAAAAAAA8AAAAAAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-12-22T14:32:57.016Z",
-              "EditorCaption": ""
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 2,
-              "Title": "Core.cs",
-              "DocumentMoniker": "D:\\Programming\\Project_C#\\Project_C#\\Core\\Core.cs",
-              "RelativeDocumentMoniker": "Project_C#\\Core\\Core.cs",
-              "ToolTip": "D:\\Programming\\Project_C#\\Project_C#\\Core\\Core.cs",
-              "RelativeToolTip": "Project_C#\\Core\\Core.cs",
-              "ViewState": "AgIAAFMAAAAAAAAAAAA3wBMAAAAxAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-12-22T14:30:39.657Z",
-              "EditorCaption": ""
-            },
-            {
-              "$type": "Document",
               "DocumentIndex": 3,
-              "Title": "Program.cs",
-              "DocumentMoniker": "D:\\Programming\\Project_C#\\Marks\\Program.cs",
-              "RelativeDocumentMoniker": "Marks\\Program.cs",
-              "ToolTip": "D:\\Programming\\Project_C#\\Marks\\Program.cs",
-              "RelativeToolTip": "Marks\\Program.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAcAAAAAAAAAAAAAAA==",
+              "Title": "AppShell.xaml.cs",
+              "DocumentMoniker": "D:\\Programming\\Practicum\\Mobile\\AppShell.xaml.cs",
+              "RelativeDocumentMoniker": "Mobile\\AppShell.xaml.cs",
+              "ToolTip": "D:\\Programming\\Practicum\\Mobile\\AppShell.xaml.cs",
+              "RelativeToolTip": "Mobile\\AppShell.xaml.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAUAAAABAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-12-22T14:25:59.527Z",
+              "WhenOpened": "2026-12-26T10:16:48.481Z",
               "EditorCaption": ""
             },
             {
               "$type": "Document",
               "DocumentIndex": 4,
-              "Title": "DijkstraMarks.cs.cs",
-              "DocumentMoniker": "D:\\Programming\\Project_C#\\Marks\\DijkstraMarks.cs.cs",
-              "RelativeDocumentMoniker": "Marks\\DijkstraMarks.cs.cs",
-              "ToolTip": "D:\\Programming\\Project_C#\\Marks\\DijkstraMarks.cs.cs",
-              "RelativeToolTip": "Marks\\DijkstraMarks.cs.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-12-22T14:25:58.691Z",
+              "Title": "AppShell.xaml",
+              "DocumentMoniker": "D:\\Programming\\Practicum\\Mobile\\AppShell.xaml",
+              "RelativeDocumentMoniker": "Mobile\\AppShell.xaml",
+              "ToolTip": "D:\\Programming\\Practicum\\Mobile\\AppShell.xaml",
+              "RelativeToolTip": "Mobile\\AppShell.xaml",
+              "ViewState": "AgIAAAUAAAAAAAAAAADwvxAAAAAIAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2026-12-26T10:16:41.376Z",
               "EditorCaption": ""
             },
             {
               "$type": "Document",
               "DocumentIndex": 5,
-              "Title": "README.md",
-              "DocumentMoniker": "D:\\Programming\\Project_C#\\tests\\README.md",
-              "RelativeDocumentMoniker": "tests\\README.md",
-              "ToolTip": "D:\\Programming\\Project_C#\\tests\\README.md",
-              "RelativeToolTip": "tests\\README.md",
-              "ViewState": "AgIAAGoAAAAAAAAAAAAAAHoAAAApAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001818|",
-              "WhenOpened": "2026-12-21T11:32:02.955Z",
+              "Title": "App.xaml.cs",
+              "DocumentMoniker": "D:\\Programming\\Practicum\\Mobile\\App.xaml.cs",
+              "RelativeDocumentMoniker": "Mobile\\App.xaml.cs",
+              "ToolTip": "D:\\Programming\\Practicum\\Mobile\\App.xaml.cs",
+              "RelativeToolTip": "Mobile\\App.xaml.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-26T10:16:28.643Z",
               "EditorCaption": ""
             },
             {
               "$type": "Document",
               "DocumentIndex": 6,
-              "Title": "CliTests.cs",
-              "DocumentMoniker": "D:\\Programming\\Project_C#\\tests\\CliTests.cs",
-              "RelativeDocumentMoniker": "tests\\CliTests.cs",
-              "ToolTip": "D:\\Programming\\Project_C#\\tests\\CliTests.cs",
-              "RelativeToolTip": "tests\\CliTests.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-12-21T11:31:44.44Z"
+              "Title": "App.xaml",
+              "DocumentMoniker": "D:\\Programming\\Practicum\\Mobile\\App.xaml",
+              "RelativeDocumentMoniker": "Mobile\\App.xaml",
+              "ToolTip": "D:\\Programming\\Practicum\\Mobile\\App.xaml",
+              "RelativeToolTip": "Mobile\\App.xaml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAYAAAAOAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2026-12-26T10:16:14.782Z",
+              "EditorCaption": ""
             },
             {
               "$type": "Document",
               "DocumentIndex": 7,
-              "Title": "DijkstraTests.cs",
-              "DocumentMoniker": "D:\\Programming\\Project_C#\\tests\\DijkstraTests.cs",
-              "RelativeDocumentMoniker": "tests\\DijkstraTests.cs",
-              "ToolTip": "D:\\Programming\\Project_C#\\tests\\DijkstraTests.cs",
-              "RelativeToolTip": "tests\\DijkstraTests.cs",
-              "ViewState": "AgIAAOwAAAAAAAAAAAAiwO8AAAAQAAAAAAAAAA==",
+              "Title": "MauiProgram.cs",
+              "DocumentMoniker": "D:\\Programming\\Practicum\\Mobile\\MauiProgram.cs",
+              "RelativeDocumentMoniker": "Mobile\\MauiProgram.cs",
+              "ToolTip": "D:\\Programming\\Practicum\\Mobile\\MauiProgram.cs",
+              "RelativeToolTip": "Mobile\\MauiProgram.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAACcAAAABAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-12-21T11:29:43.151Z"
+              "WhenOpened": "2026-12-26T10:16:02.433Z",
+              "EditorCaption": ""
             },
             {
               "$type": "Document",
               "DocumentIndex": 8,
-              "Title": "README.md",
-              "DocumentMoniker": "D:\\Programming\\Project_C#\\Project_C#\\README.md",
-              "RelativeDocumentMoniker": "Project_C#\\README.md",
-              "ToolTip": "D:\\Programming\\Project_C#\\Project_C#\\README.md",
-              "RelativeToolTip": "Project_C#\\README.md",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA4AAAASAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001818|",
-              "WhenOpened": "2026-12-17T13:48:05.331Z"
+              "Title": "AboutPage.xaml.cs",
+              "DocumentMoniker": "D:\\Programming\\Practicum\\Mobile\\Pages\\AboutPage.xaml.cs",
+              "RelativeDocumentMoniker": "Mobile\\Pages\\AboutPage.xaml.cs",
+              "ToolTip": "D:\\Programming\\Practicum\\Mobile\\Pages\\AboutPage.xaml.cs",
+              "RelativeToolTip": "Mobile\\Pages\\AboutPage.xaml.cs",
+              "ViewState": "AgIAAAMAAAAAAAAAAAAAAAsAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-26T10:15:35.85Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "AboutPage.xaml",
+              "DocumentMoniker": "D:\\Programming\\Practicum\\Mobile\\Pages\\AboutPage.xaml",
+              "RelativeDocumentMoniker": "Mobile\\Pages\\AboutPage.xaml",
+              "ToolTip": "D:\\Programming\\Practicum\\Mobile\\Pages\\AboutPage.xaml",
+              "RelativeToolTip": "Mobile\\Pages\\AboutPage.xaml",
+              "ViewState": "AgIAAAMAAAAAAAAAAAAAAAYAAAArAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2026-12-26T10:15:14.596Z",
+              "EditorCaption": ""
             },
             {
               "$type": "Document",
               "DocumentIndex": 9,
-              "Title": "Project_C#.csproj",
-              "DocumentMoniker": "D:\\Programming\\Project_C#\\Project_C#\\Project_C#.csproj",
-              "RelativeDocumentMoniker": "Project_C#\\Project_C#.csproj",
-              "ToolTip": "D:\\Programming\\Project_C#\\Project_C#\\Project_C#.csproj",
-              "RelativeToolTip": "Project_C#\\Project_C#.csproj",
+              "Title": "HistoryPage.xaml.cs",
+              "DocumentMoniker": "D:\\Programming\\Practicum\\Mobile\\Pages\\HistoryPage.xaml.cs",
+              "RelativeDocumentMoniker": "Mobile\\Pages\\HistoryPage.xaml.cs",
+              "ToolTip": "D:\\Programming\\Practicum\\Mobile\\Pages\\HistoryPage.xaml.cs",
+              "RelativeToolTip": "Mobile\\Pages\\HistoryPage.xaml.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABQAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-26T10:14:45.082Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "HistoryPage.xaml",
+              "DocumentMoniker": "D:\\Programming\\Practicum\\Mobile\\Pages\\HistoryPage.xaml",
+              "RelativeDocumentMoniker": "Mobile\\Pages\\HistoryPage.xaml",
+              "ToolTip": "D:\\Programming\\Practicum\\Mobile\\Pages\\HistoryPage.xaml",
+              "RelativeToolTip": "Mobile\\Pages\\HistoryPage.xaml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAMAAAA3AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2026-12-26T10:14:19.209Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "CalcPage.xaml.cs",
+              "DocumentMoniker": "D:\\Programming\\Practicum\\Mobile\\Pages\\CalcPage.xaml.cs",
+              "RelativeDocumentMoniker": "Mobile\\Pages\\CalcPage.xaml.cs",
+              "ToolTip": "D:\\Programming\\Practicum\\Mobile\\Pages\\CalcPage.xaml.cs",
+              "RelativeToolTip": "Mobile\\Pages\\CalcPage.xaml.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-26T10:13:55.202Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "CalcPage.xaml",
+              "DocumentMoniker": "D:\\Programming\\Practicum\\Mobile\\Pages\\CalcPage.xaml",
+              "RelativeDocumentMoniker": "Mobile\\Pages\\CalcPage.xaml",
+              "ToolTip": "D:\\Programming\\Practicum\\Mobile\\Pages\\CalcPage.xaml",
+              "RelativeToolTip": "Mobile\\Pages\\CalcPage.xaml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAYAAAANAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2026-12-26T10:13:18.051Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "AboutViewModel.cs",
+              "DocumentMoniker": "D:\\Programming\\Practicum\\Mobile\\ViewsModels\\AboutViewModel.cs",
+              "RelativeDocumentMoniker": "Mobile\\ViewsModels\\AboutViewModel.cs",
+              "ToolTip": "D:\\Programming\\Practicum\\Mobile\\ViewsModels\\AboutViewModel.cs",
+              "RelativeToolTip": "Mobile\\ViewsModels\\AboutViewModel.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-26T10:07:06.597Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "DijkstraViewModel.cs",
+              "DocumentMoniker": "D:\\Programming\\Practicum\\Mobile\\ViewsModels\\DijkstraViewModel.cs",
+              "RelativeDocumentMoniker": "Mobile\\ViewsModels\\DijkstraViewModel.cs",
+              "ToolTip": "D:\\Programming\\Practicum\\Mobile\\ViewsModels\\DijkstraViewModel.cs",
+              "RelativeToolTip": "Mobile\\ViewsModels\\DijkstraViewModel.cs",
               "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-26T10:06:09.275Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
+              "Title": "HistoryViewModel.cs",
+              "DocumentMoniker": "D:\\Programming\\Practicum\\Mobile\\ViewsModels\\HistoryViewModel.cs",
+              "RelativeDocumentMoniker": "Mobile\\ViewsModels\\HistoryViewModel.cs",
+              "ToolTip": "D:\\Programming\\Practicum\\Mobile\\ViewsModels\\HistoryViewModel.cs",
+              "RelativeToolTip": "Mobile\\ViewsModels\\HistoryViewModel.cs",
+              "ViewState": "AgIAABMAAAAAAAAAAAAkwAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-26T10:05:43.148Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 15,
+              "Title": "IFileSelector.cs",
+              "DocumentMoniker": "D:\\Programming\\Practicum\\Mobile\\Models\\IFileSelector.cs",
+              "RelativeDocumentMoniker": "Mobile\\Models\\IFileSelector.cs",
+              "ToolTip": "D:\\Programming\\Practicum\\Mobile\\Models\\IFileSelector.cs",
+              "RelativeToolTip": "Mobile\\Models\\IFileSelector.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAUAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-26T10:05:28.448Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 16,
+              "Title": "HistoryStore.cs",
+              "DocumentMoniker": "D:\\Programming\\Practicum\\Mobile\\Models\\HistoryStore.cs",
+              "RelativeDocumentMoniker": "Mobile\\Models\\HistoryStore.cs",
+              "ToolTip": "D:\\Programming\\Practicum\\Mobile\\Models\\HistoryStore.cs",
+              "RelativeToolTip": "Mobile\\Models\\HistoryStore.cs",
+              "ViewState": "AgIAAB4AAAAAAAAAAAAqwCwAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-26T10:02:58.503Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 17,
+              "Title": "MauiFileSelector.cs",
+              "DocumentMoniker": "D:\\Programming\\Practicum\\Mobile\\ViewsModels\\MauiFileSelector.cs",
+              "RelativeDocumentMoniker": "Mobile\\ViewsModels\\MauiFileSelector.cs",
+              "ToolTip": "D:\\Programming\\Practicum\\Mobile\\ViewsModels\\MauiFileSelector.cs",
+              "RelativeToolTip": "Mobile\\ViewsModels\\MauiFileSelector.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABAAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-26T10:02:43.585Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 18,
+              "Title": "MauiMessageBox.cs",
+              "DocumentMoniker": "D:\\Programming\\Practicum\\Mobile\\Models\\MauiMessageBox.cs",
+              "RelativeDocumentMoniker": "Mobile\\Models\\MauiMessageBox.cs",
+              "ToolTip": "D:\\Programming\\Practicum\\Mobile\\Models\\MauiMessageBox.cs",
+              "RelativeToolTip": "Mobile\\Models\\MauiMessageBox.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA0AAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-26T10:02:20.754Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 19,
+              "Title": "IMessageBox.cs",
+              "DocumentMoniker": "D:\\Programming\\Practicum\\Mobile\\Models\\IMessageBox.cs",
+              "RelativeDocumentMoniker": "Mobile\\Models\\IMessageBox.cs",
+              "ToolTip": "D:\\Programming\\Practicum\\Mobile\\Models\\IMessageBox.cs",
+              "RelativeToolTip": "Mobile\\Models\\IMessageBox.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAUAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-26T10:01:59.178Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 21,
+              "Title": "GraphParser.cs",
+              "DocumentMoniker": "D:\\Programming\\Practicum\\Mobile\\Models\\GraphParser.cs",
+              "RelativeDocumentMoniker": "Mobile\\Models\\GraphParser.cs",
+              "ToolTip": "D:\\Programming\\Practicum\\Mobile\\Models\\GraphParser.cs",
+              "RelativeToolTip": "Mobile\\Models\\GraphParser.cs",
+              "ViewState": "AgIAAC8AAAAAAAAAAAAqwD0AAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-26T10:00:36.67Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 22,
+              "Title": "Core.cs",
+              "DocumentMoniker": "D:\\Programming\\Practicum\\Project_C#\\Core\\Core.cs",
+              "RelativeDocumentMoniker": "Project_C#\\Core\\Core.cs",
+              "ToolTip": "D:\\Programming\\Practicum\\Project_C#\\Core\\Core.cs",
+              "RelativeToolTip": "Project_C#\\Core\\Core.cs",
+              "ViewState": "AgIAAKMAAAAAAAAAAAAqwLEAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-26T09:59:18.816Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 23,
+              "Title": "Project_C#",
+              "DocumentMoniker": "D:\\Programming\\Practicum\\Project_C#\\Project_C#.csproj",
+              "RelativeDocumentMoniker": "Project_C#\\Project_C#.csproj",
+              "ToolTip": "D:\\Programming\\Practicum\\Project_C#\\Project_C#.csproj",
+              "RelativeToolTip": "Project_C#\\Project_C#.csproj",
+              "ViewState": "AgIAAAYAAAAAAAAAAAAAAAsAAAAOAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
-              "WhenOpened": "2026-12-17T13:29:57.498Z"
+              "WhenOpened": "2026-12-26T09:58:42.338Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 20,
+              "Title": "HistoryItem.cs",
+              "DocumentMoniker": "D:\\Programming\\Practicum\\Mobile\\Models\\HistoryItem.cs",
+              "RelativeDocumentMoniker": "Mobile\\Models\\HistoryItem.cs",
+              "ToolTip": "D:\\Programming\\Practicum\\Mobile\\Models\\HistoryItem.cs",
+              "RelativeToolTip": "Mobile\\Models\\HistoryItem.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAIAAABcAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-26T09:47:06.352Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "Mobile.csproj",
+              "DocumentMoniker": "D:\\Programming\\Practicum\\Mobile\\Mobile.csproj",
+              "RelativeDocumentMoniker": "Mobile\\Mobile.csproj",
+              "ToolTip": "D:\\Programming\\Practicum\\Mobile\\Mobile.csproj",
+              "RelativeToolTip": "Mobile\\Mobile.csproj",
+              "ViewState": "AgIAAAYAAAAAAAAAAAAAABEAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2026-12-26T09:47:06.364Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 24,
+              "Title": "Marks.md",
+              "DocumentMoniker": "D:\\Programming\\Practicum\\Marks\\Marks.md",
+              "RelativeDocumentMoniker": "Marks\\Marks.md",
+              "ToolTip": "D:\\Programming\\Practicum\\Marks\\Marks.md",
+              "RelativeToolTip": "Marks\\Marks.md",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAACcAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001818|",
+              "WhenOpened": "2026-12-26T09:47:06.374Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 25,
+              "Title": "Program.cs",
+              "DocumentMoniker": "D:\\Programming\\Practicum\\Project_C#\\CLI\\Program.cs",
+              "RelativeDocumentMoniker": "Project_C#\\CLI\\Program.cs",
+              "ToolTip": "D:\\Programming\\Practicum\\Project_C#\\CLI\\Program.cs",
+              "RelativeToolTip": "Project_C#\\CLI\\Program.cs",
+              "ViewState": "AgIAAAMAAAAAAAAAAAAAAA8AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-26T09:47:06.382Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 26,
+              "Title": "Program.cs",
+              "DocumentMoniker": "D:\\Programming\\Practicum\\Marks\\Program.cs",
+              "RelativeDocumentMoniker": "Marks\\Program.cs",
+              "ToolTip": "D:\\Programming\\Practicum\\Marks\\Program.cs",
+              "RelativeToolTip": "Marks\\Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAcAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-26T09:47:06.404Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 27,
+              "Title": "DijkstraMarks.cs.cs",
+              "DocumentMoniker": "D:\\Programming\\Practicum\\Marks\\DijkstraMarks.cs.cs",
+              "RelativeDocumentMoniker": "Marks\\DijkstraMarks.cs.cs",
+              "ToolTip": "D:\\Programming\\Practicum\\Marks\\DijkstraMarks.cs.cs",
+              "RelativeToolTip": "Marks\\DijkstraMarks.cs.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-26T09:47:06.415Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 28,
+              "Title": "README.md",
+              "DocumentMoniker": "D:\\Programming\\Practicum\\tests\\README.md",
+              "RelativeDocumentMoniker": "tests\\README.md",
+              "ToolTip": "D:\\Programming\\Practicum\\tests\\README.md",
+              "RelativeToolTip": "tests\\README.md",
+              "ViewState": "AgIAAGoAAAAAAAAAAAAAAHoAAAApAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001818|",
+              "WhenOpened": "2026-12-26T09:47:06.426Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 29,
+              "Title": "CliTests.cs",
+              "DocumentMoniker": "D:\\Programming\\Practicum\\tests\\CliTests.cs",
+              "RelativeDocumentMoniker": "tests\\CliTests.cs",
+              "ToolTip": "D:\\Programming\\Practicum\\tests\\CliTests.cs",
+              "RelativeToolTip": "tests\\CliTests.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-26T09:47:06.435Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 30,
+              "Title": "DijkstraTests.cs",
+              "DocumentMoniker": "D:\\Programming\\Practicum\\tests\\DijkstraTests.cs",
+              "RelativeDocumentMoniker": "tests\\DijkstraTests.cs",
+              "ToolTip": "D:\\Programming\\Practicum\\tests\\DijkstraTests.cs",
+              "RelativeToolTip": "tests\\DijkstraTests.cs",
+              "ViewState": "AgIAAOwAAAAAAAAAAAAiwO8AAAAQAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-26T09:47:06.447Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 31,
+              "Title": "README.md",
+              "DocumentMoniker": "D:\\Programming\\Practicum\\Project_C#\\README.md",
+              "RelativeDocumentMoniker": "Project_C#\\README.md",
+              "ToolTip": "D:\\Programming\\Practicum\\Project_C#\\README.md",
+              "RelativeToolTip": "Project_C#\\README.md",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA4AAAASAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001818|",
+              "WhenOpened": "2026-12-26T09:47:06.459Z",
+              "EditorCaption": ""
             }
           ]
         }

@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<ContentPage xmlns="http://schemas.microsoft.com/dotnet/2021/maui"
+             xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
+             xmlns:vm="clr-namespace:Mobile.ViewModels"
+             x:Class="Mobile.Pages.CalcPage"
+             x:DataType="vm:DijkstraViewModel"
+             Title="Расчёт">
+    <ScrollView>
+        <VerticalStackLayout Padding="16" Spacing="10">
+            <HorizontalStackLayout Spacing="10">
+                <Button Text="Выбрать файл" Command="{Binding PickFileCommand}" />
+            </HorizontalStackLayout>
+
+            <Editor Text="{Binding Input}" HeightRequest="160"
+                    Placeholder="n m s t и рёбра u v w" />
+
+            <Button Text="Выполнить" Command="{Binding RunCommand}" />
+
+            <ActivityIndicator IsRunning="{Binding IsBusy}" IsVisible="{Binding IsBusy}" />
+
+            <Label Text="{Binding ErrorText}" TextColor="Red" />
+            <Label Text="{Binding DistanceText}" FontAttributes="Bold" />
+            <Label Text="{Binding PathText}" FontFamily="Courier" />
+            <Label Text="{Binding AllText}" FontFamily="Courier" />
+        </VerticalStackLayout>
+    </ScrollView>
+</ContentPage>

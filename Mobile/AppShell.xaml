@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<Shell xmlns="http://schemas.microsoft.com/dotnet/2021/maui"
+       xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
+       xmlns:pages="clr-namespace:Mobile.Pages"
+       x:Class="Mobile.AppShell">
+    <TabBar>
+        <Tab Title="Расчёт">
+            <ShellContent ContentTemplate="{DataTemplate pages:CalcPage}" />
+        </Tab>
+        <Tab Title="История">
+            <ShellContent ContentTemplate="{DataTemplate pages:HistoryPage}" />
+        </Tab>
+        <Tab Title="О программе">
+            <ShellContent ContentTemplate="{DataTemplate pages:AboutPage}" />
+        </Tab>
+    </TabBar>
+</Shell>

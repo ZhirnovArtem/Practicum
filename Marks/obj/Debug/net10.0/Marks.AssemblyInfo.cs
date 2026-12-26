@@ -14,7 +14,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("Marks")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+1335a77d2633510311d498e8925a1d513eee7496")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+c18ba88ab81a26610ad9de9d006f708964197cc2")]
 [assembly: System.Reflection.AssemblyProductAttribute("Marks")]
 [assembly: System.Reflection.AssemblyTitleAttribute("Marks")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]

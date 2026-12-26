@@ -1,17 +1,17 @@
 {
   "format": 1,
   "restore": {
-    "D:\\Programming\\Project_C#\\tests\\tests.csproj": {}
+    "D:\\Programming\\Practicum\\tests\\tests.csproj": {}
   },
   "projects": {
-    "D:\\Programming\\Project_C#\\Project_C#\\Project_C#.csproj": {
+    "D:\\Programming\\Practicum\\Project_C#\\Project_C#.csproj": {
       "version": "1.0.0",
       "restore": {
-        "projectUniqueName": "D:\\Programming\\Project_C#\\Project_C#\\Project_C#.csproj",
+        "projectUniqueName": "D:\\Programming\\Practicum\\Project_C#\\Project_C#.csproj",
         "projectName": "Project_C#",
-        "projectPath": "D:\\Programming\\Project_C#\\Project_C#\\Project_C#.csproj",
+        "projectPath": "D:\\Programming\\Practicum\\Project_C#\\Project_C#.csproj",
         "packagesPath": "C:\\Users\\user\\.nuget\\packages\\",
-        "outputPath": "D:\\Programming\\Project_C#\\Project_C#\\obj\\",
+        "outputPath": "D:\\Programming\\Practicum\\Project_C#\\obj\\",
         "projectStyle": "PackageReference",
         "fallbackFolders": [
           "D:\\Programming\\VisualSDK\\NuGetPackages"
@@ -346,14 +346,14 @@
         }
       }
     },
-    "D:\\Programming\\Project_C#\\tests\\tests.csproj": {
+    "D:\\Programming\\Practicum\\tests\\tests.csproj": {
       "version": "1.0.0",
       "restore": {
-        "projectUniqueName": "D:\\Programming\\Project_C#\\tests\\tests.csproj",
+        "projectUniqueName": "D:\\Programming\\Practicum\\tests\\tests.csproj",
         "projectName": "tests",
-        "projectPath": "D:\\Programming\\Project_C#\\tests\\tests.csproj",
+        "projectPath": "D:\\Programming\\Practicum\\tests\\tests.csproj",
         "packagesPath": "C:\\Users\\user\\.nuget\\packages\\",
-        "outputPath": "D:\\Programming\\Project_C#\\tests\\obj\\",
+        "outputPath": "D:\\Programming\\Practicum\\tests\\obj\\",
         "projectStyle": "PackageReference",
         "fallbackFolders": [
           "D:\\Programming\\VisualSDK\\NuGetPackages"
@@ -376,8 +376,8 @@
             "framework": "net10.0",
             "targetAlias": "net10.0",
             "projectReferences": {
-              "D:\\Programming\\Project_C#\\Project_C#\\Project_C#.csproj": {
-                "projectPath": "D:\\Programming\\Project_C#\\Project_C#\\Project_C#.csproj"
+              "D:\\Programming\\Practicum\\Project_C#\\Project_C#.csproj": {
+                "projectPath": "D:\\Programming\\Practicum\\Project_C#\\Project_C#.csproj"
               }
             }
           }

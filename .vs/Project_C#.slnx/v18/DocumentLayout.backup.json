@@ -1,33 +1,69 @@
 {
   "Version": 1,
-  "WorkspaceRootPath": "D:\\Programming\\Project_C#\\",
+  "WorkspaceRootPath": "D:\\Programming\\Practicum\\",
   "Documents": [
     {
-      "AbsoluteMoniker": "D:0:0:{7F18A909-24F9-4D9E-9F40-EBC2843832F2}|tests\\tests.csproj|d:\\programming\\project_c#\\tests\\readme.md||{EFC0BB08-EA7D-40C6-A696-C870411A895B}",
-      "RelativeMoniker": "D:0:0:{7F18A909-24F9-4D9E-9F40-EBC2843832F2}|tests\\tests.csproj|solutionrelative:tests\\readme.md||{EFC0BB08-EA7D-40C6-A696-C870411A895B}"
+      "AbsoluteMoniker": "D:0:0:{74E1EDBD-42C9-452E-A8AF-3B2D5DA54BC0}|Mobile\\Mobile.csproj|d:\\programming\\practicum\\mobile\\mobile.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
+      "RelativeMoniker": "D:0:0:{74E1EDBD-42C9-452E-A8AF-3B2D5DA54BC0}|Mobile\\Mobile.csproj|solutionrelative:mobile\\mobile.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{7F18A909-24F9-4D9E-9F40-EBC2843832F2}|tests\\tests.csproj|d:\\programming\\project_c#\\tests\\clitests.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{7F18A909-24F9-4D9E-9F40-EBC2843832F2}|tests\\tests.csproj|solutionrelative:tests\\clitests.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+      "AbsoluteMoniker": "D:0:0:{74E1EDBD-42C9-452E-A8AF-3B2D5DA54BC0}|Mobile\\Mobile.csproj|d:\\programming\\practicum\\mobile\\models\\historyitems.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{74E1EDBD-42C9-452E-A8AF-3B2D5DA54BC0}|Mobile\\Mobile.csproj|solutionrelative:mobile\\models\\historyitems.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{7F18A909-24F9-4D9E-9F40-EBC2843832F2}|tests\\tests.csproj|d:\\programming\\project_c#\\tests\\dijkstratests.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{7F18A909-24F9-4D9E-9F40-EBC2843832F2}|tests\\tests.csproj|solutionrelative:tests\\dijkstratests.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+      "AbsoluteMoniker": "D:0:0:{74E1EDBD-42C9-452E-A8AF-3B2D5DA54BC0}|Mobile\\Mobile.csproj|d:\\programming\\practicum\\mobile\\models\\historystore.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{74E1EDBD-42C9-452E-A8AF-3B2D5DA54BC0}|Mobile\\Mobile.csproj|solutionrelative:mobile\\models\\historystore.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{220390DE-C08E-CADF-8062-437418679194}|Project_C#\\Project_C#.csproj|d:\\programming\\project_c#\\project_c#\\core\\core.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{220390DE-C08E-CADF-8062-437418679194}|Project_C#\\Project_C#.csproj|solutionrelative:project_c#\\core\\core.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+      "AbsoluteMoniker": "D:0:0:{74E1EDBD-42C9-452E-A8AF-3B2D5DA54BC0}|Mobile\\Mobile.csproj|d:\\programming\\practicum\\mobile\\models\\ifileselector.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{74E1EDBD-42C9-452E-A8AF-3B2D5DA54BC0}|Mobile\\Mobile.csproj|solutionrelative:mobile\\models\\ifileselector.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{220390DE-C08E-CADF-8062-437418679194}|Project_C#\\Project_C#.csproj|d:\\programming\\project_c#\\project_c#\\cli\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "AbsoluteMoniker": "D:0:0:{74E1EDBD-42C9-452E-A8AF-3B2D5DA54BC0}|Mobile\\Mobile.csproj|d:\\programming\\practicum\\mobile\\models\\imessagebox.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{74E1EDBD-42C9-452E-A8AF-3B2D5DA54BC0}|Mobile\\Mobile.csproj|solutionrelative:mobile\\models\\imessagebox.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{74E1EDBD-42C9-452E-A8AF-3B2D5DA54BC0}|Mobile\\Mobile.csproj|d:\\programming\\practicum\\mobile\\models\\rleformat.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{74E1EDBD-42C9-452E-A8AF-3B2D5DA54BC0}|Mobile\\Mobile.csproj|solutionrelative:mobile\\models\\rleformat.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E3BC6688-8EA2-4D82-974D-C0F64EFD72AB}|Marks\\Marks.csproj|d:\\programming\\practicum\\marks\\marks.md||{EFC0BB08-EA7D-40C6-A696-C870411A895B}",
+      "RelativeMoniker": "D:0:0:{E3BC6688-8EA2-4D82-974D-C0F64EFD72AB}|Marks\\Marks.csproj|solutionrelative:marks\\marks.md||{EFC0BB08-EA7D-40C6-A696-C870411A895B}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{220390DE-C08E-CADF-8062-437418679194}|Project_C#\\Project_C#.csproj|d:\\programming\\practicum\\project_c#\\cli\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{220390DE-C08E-CADF-8062-437418679194}|Project_C#\\Project_C#.csproj|solutionrelative:project_c#\\cli\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{220390DE-C08E-CADF-8062-437418679194}|Project_C#\\Project_C#.csproj|d:\\programming\\project_c#\\project_c#\\readme.md||{EFC0BB08-EA7D-40C6-A696-C870411A895B}",
+      "AbsoluteMoniker": "D:0:0:{220390DE-C08E-CADF-8062-437418679194}|Project_C#\\Project_C#.csproj|d:\\programming\\practicum\\project_c#\\core\\core.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{220390DE-C08E-CADF-8062-437418679194}|Project_C#\\Project_C#.csproj|solutionrelative:project_c#\\core\\core.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E3BC6688-8EA2-4D82-974D-C0F64EFD72AB}|Marks\\Marks.csproj|d:\\programming\\practicum\\marks\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E3BC6688-8EA2-4D82-974D-C0F64EFD72AB}|Marks\\Marks.csproj|solutionrelative:marks\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E3BC6688-8EA2-4D82-974D-C0F64EFD72AB}|Marks\\Marks.csproj|d:\\programming\\practicum\\marks\\dijkstramarks.cs.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E3BC6688-8EA2-4D82-974D-C0F64EFD72AB}|Marks\\Marks.csproj|solutionrelative:marks\\dijkstramarks.cs.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7F18A909-24F9-4D9E-9F40-EBC2843832F2}|tests\\tests.csproj|d:\\programming\\practicum\\tests\\readme.md||{EFC0BB08-EA7D-40C6-A696-C870411A895B}",
+      "RelativeMoniker": "D:0:0:{7F18A909-24F9-4D9E-9F40-EBC2843832F2}|tests\\tests.csproj|solutionrelative:tests\\readme.md||{EFC0BB08-EA7D-40C6-A696-C870411A895B}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7F18A909-24F9-4D9E-9F40-EBC2843832F2}|tests\\tests.csproj|d:\\programming\\practicum\\tests\\clitests.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{7F18A909-24F9-4D9E-9F40-EBC2843832F2}|tests\\tests.csproj|solutionrelative:tests\\clitests.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7F18A909-24F9-4D9E-9F40-EBC2843832F2}|tests\\tests.csproj|d:\\programming\\practicum\\tests\\dijkstratests.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{7F18A909-24F9-4D9E-9F40-EBC2843832F2}|tests\\tests.csproj|solutionrelative:tests\\dijkstratests.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{220390DE-C08E-CADF-8062-437418679194}|Project_C#\\Project_C#.csproj|d:\\programming\\practicum\\project_c#\\readme.md||{EFC0BB08-EA7D-40C6-A696-C870411A895B}",
       "RelativeMoniker": "D:0:0:{220390DE-C08E-CADF-8062-437418679194}|Project_C#\\Project_C#.csproj|solutionrelative:project_c#\\readme.md||{EFC0BB08-EA7D-40C6-A696-C870411A895B}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{220390DE-C08E-CADF-8062-437418679194}|Project_C#\\Project_C#.csproj|d:\\programming\\project_c#\\project_c#\\project_c#.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
+      "AbsoluteMoniker": "D:0:0:{220390DE-C08E-CADF-8062-437418679194}|Project_C#\\Project_C#.csproj|d:\\programming\\practicum\\project_c#\\project_c#.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
       "RelativeMoniker": "D:0:0:{220390DE-C08E-CADF-8062-437418679194}|Project_C#\\Project_C#.csproj|solutionrelative:project_c#\\project_c#.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
     }
   ],
@@ -38,97 +74,207 @@
       "DocumentGroups": [
         {
           "DockedWidth": 200,
-          "SelectedChildIndex": 0,
+          "SelectedChildIndex": 5,
           "Children": [
             {
               "$type": "Document",
-              "DocumentIndex": 0,
-              "Title": "README.md",
-              "DocumentMoniker": "D:\\Programming\\Project_C#\\tests\\README.md",
-              "RelativeDocumentMoniker": "tests\\README.md",
-              "ToolTip": "D:\\Programming\\Project_C#\\tests\\README.md",
-              "RelativeToolTip": "tests\\README.md",
-              "ViewState": "AgIAAGoAAAAAAAAAAAAAAHoAAAApAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001818|",
-              "WhenOpened": "2026-12-21T11:32:02.955Z",
-              "EditorCaption": ""
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 1,
-              "Title": "CliTests.cs",
-              "DocumentMoniker": "D:\\Programming\\Project_C#\\tests\\CliTests.cs",
-              "RelativeDocumentMoniker": "tests\\CliTests.cs",
-              "ToolTip": "D:\\Programming\\Project_C#\\tests\\CliTests.cs",
-              "RelativeToolTip": "tests\\CliTests.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-12-21T11:31:44.44Z",
-              "EditorCaption": ""
-            },
-            {
-              "$type": "Document",
               "DocumentIndex": 2,
-              "Title": "DijkstraTests.cs",
-              "DocumentMoniker": "D:\\Programming\\Project_C#\\tests\\DijkstraTests.cs",
-              "RelativeDocumentMoniker": "tests\\DijkstraTests.cs",
-              "ToolTip": "D:\\Programming\\Project_C#\\tests\\DijkstraTests.cs",
-              "RelativeToolTip": "tests\\DijkstraTests.cs",
-              "ViewState": "AgIAAOwAAAAAAAAAAAAiwO8AAAAQAAAAAAAAAA==",
+              "Title": "HistoryStore.cs",
+              "DocumentMoniker": "D:\\Programming\\Practicum\\Mobile\\Models\\HistoryStore.cs",
+              "RelativeDocumentMoniker": "Mobile\\Models\\HistoryStore.cs",
+              "ToolTip": "D:\\Programming\\Practicum\\Mobile\\Models\\HistoryStore.cs",
+              "RelativeToolTip": "Mobile\\Models\\HistoryStore.cs",
+              "ViewState": "AgIAABoAAAAAAAAAAAAqwCgAAAABAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-12-21T11:29:43.151Z",
+              "WhenOpened": "2026-12-26T09:44:32.831Z",
               "EditorCaption": ""
             },
             {
               "$type": "Document",
               "DocumentIndex": 3,
-              "Title": "Core.cs",
-              "DocumentMoniker": "D:\\Programming\\Project_C#\\Project_C#\\Core\\Core.cs",
-              "RelativeDocumentMoniker": "Project_C#\\Core\\Core.cs",
-              "ToolTip": "D:\\Programming\\Project_C#\\Project_C#\\Core\\Core.cs",
-              "RelativeToolTip": "Project_C#\\Core\\Core.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Title": "IFileSelector.cs",
+              "DocumentMoniker": "D:\\Programming\\Practicum\\Mobile\\Models\\IFileSelector.cs",
+              "RelativeDocumentMoniker": "Mobile\\Models\\IFileSelector.cs",
+              "ToolTip": "D:\\Programming\\Practicum\\Mobile\\Models\\IFileSelector.cs",
+              "RelativeToolTip": "Mobile\\Models\\IFileSelector.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAUAAAABAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-12-21T11:29:42.339Z",
+              "WhenOpened": "2026-12-26T09:44:15.851Z",
               "EditorCaption": ""
             },
             {
               "$type": "Document",
               "DocumentIndex": 4,
-              "Title": "Program.cs",
-              "DocumentMoniker": "D:\\Programming\\Project_C#\\Project_C#\\CLI\\Program.cs",
-              "RelativeDocumentMoniker": "Project_C#\\CLI\\Program.cs",
-              "ToolTip": "D:\\Programming\\Project_C#\\Project_C#\\CLI\\Program.cs",
-              "RelativeToolTip": "Project_C#\\CLI\\Program.cs",
-              "ViewState": "AgIAAEgAAAAAAAAAAAAIwBAAAABBAAAAAAAAAA==",
+              "Title": "IMessageBox.cs",
+              "DocumentMoniker": "D:\\Programming\\Practicum\\Mobile\\Models\\IMessageBox.cs",
+              "RelativeDocumentMoniker": "Mobile\\Models\\IMessageBox.cs",
+              "ToolTip": "D:\\Programming\\Practicum\\Mobile\\Models\\IMessageBox.cs",
+              "RelativeToolTip": "Mobile\\Models\\IMessageBox.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAUAAAABAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-12-21T11:15:10.722Z",
+              "WhenOpened": "2026-12-26T09:43:48.592Z",
               "EditorCaption": ""
             },
             {
               "$type": "Document",
               "DocumentIndex": 5,
-              "Title": "README.md",
-              "DocumentMoniker": "D:\\Programming\\Project_C#\\Project_C#\\README.md",
-              "RelativeDocumentMoniker": "Project_C#\\README.md",
-              "ToolTip": "D:\\Programming\\Project_C#\\Project_C#\\README.md",
-              "RelativeToolTip": "Project_C#\\README.md",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA4AAAASAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001818|",
-              "WhenOpened": "2026-12-17T13:48:05.331Z",
+              "Title": "RleFormat.cs",
+              "DocumentMoniker": "D:\\Programming\\Practicum\\Mobile\\Models\\RleFormat.cs",
+              "RelativeDocumentMoniker": "Mobile\\Models\\RleFormat.cs",
+              "ToolTip": "D:\\Programming\\Practicum\\Mobile\\Models\\RleFormat.cs",
+              "RelativeToolTip": "Mobile\\Models\\RleFormat.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAcAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-26T09:43:00.568Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "HistoryItems.cs",
+              "DocumentMoniker": "D:\\Programming\\Practicum\\Mobile\\Models\\HistoryItems.cs",
+              "RelativeDocumentMoniker": "Mobile\\Models\\HistoryItems.cs",
+              "ToolTip": "D:\\Programming\\Practicum\\Mobile\\Models\\HistoryItems.cs",
+              "RelativeToolTip": "Mobile\\Models\\HistoryItems.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAIAAABAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-26T09:41:28.799Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Mobile",
+              "DocumentMoniker": "D:\\Programming\\Practicum\\Mobile\\Mobile.csproj",
+              "RelativeDocumentMoniker": "Mobile\\Mobile.csproj",
+              "ToolTip": "D:\\Programming\\Practicum\\Mobile\\Mobile.csproj*",
+              "RelativeToolTip": "Mobile\\Mobile.csproj*",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2026-12-26T09:40:19.761Z",
               "EditorCaption": ""
             },
             {
               "$type": "Document",
               "DocumentIndex": 6,
+              "Title": "Marks.md",
+              "DocumentMoniker": "D:\\Programming\\Practicum\\Marks\\Marks.md",
+              "RelativeDocumentMoniker": "Marks\\Marks.md",
+              "ToolTip": "D:\\Programming\\Practicum\\Marks\\Marks.md",
+              "RelativeToolTip": "Marks\\Marks.md",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAACcAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001818|",
+              "WhenOpened": "2026-12-22T14:40:01.902Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "Program.cs",
+              "DocumentMoniker": "D:\\Programming\\Practicum\\Project_C#\\CLI\\Program.cs",
+              "RelativeDocumentMoniker": "Project_C#\\CLI\\Program.cs",
+              "ToolTip": "D:\\Programming\\Practicum\\Project_C#\\CLI\\Program.cs",
+              "RelativeToolTip": "Project_C#\\CLI\\Program.cs",
+              "ViewState": "AgIAAAMAAAAAAAAAAAAAAA8AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-22T14:32:57.016Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "Core.cs",
+              "DocumentMoniker": "D:\\Programming\\Practicum\\Project_C#\\Core\\Core.cs",
+              "RelativeDocumentMoniker": "Project_C#\\Core\\Core.cs",
+              "ToolTip": "D:\\Programming\\Practicum\\Project_C#\\Core\\Core.cs",
+              "RelativeToolTip": "Project_C#\\Core\\Core.cs",
+              "ViewState": "AgIAAFMAAAAAAAAAAAA3wBMAAAAxAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-22T14:30:39.657Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "Program.cs",
+              "DocumentMoniker": "D:\\Programming\\Practicum\\Marks\\Program.cs",
+              "RelativeDocumentMoniker": "Marks\\Program.cs",
+              "ToolTip": "D:\\Programming\\Practicum\\Marks\\Program.cs",
+              "RelativeToolTip": "Marks\\Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAcAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-22T14:25:59.527Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "DijkstraMarks.cs.cs",
+              "DocumentMoniker": "D:\\Programming\\Practicum\\Marks\\DijkstraMarks.cs.cs",
+              "RelativeDocumentMoniker": "Marks\\DijkstraMarks.cs.cs",
+              "ToolTip": "D:\\Programming\\Practicum\\Marks\\DijkstraMarks.cs.cs",
+              "RelativeToolTip": "Marks\\DijkstraMarks.cs.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-22T14:25:58.691Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "README.md",
+              "DocumentMoniker": "D:\\Programming\\Practicum\\tests\\README.md",
+              "RelativeDocumentMoniker": "tests\\README.md",
+              "ToolTip": "D:\\Programming\\Practicum\\tests\\README.md",
+              "RelativeToolTip": "tests\\README.md",
+              "ViewState": "AgIAAGoAAAAAAAAAAAAAAHoAAAApAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001818|",
+              "WhenOpened": "2026-12-21T11:32:02.955Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "CliTests.cs",
+              "DocumentMoniker": "D:\\Programming\\Practicum\\tests\\CliTests.cs",
+              "RelativeDocumentMoniker": "tests\\CliTests.cs",
+              "ToolTip": "D:\\Programming\\Practicum\\tests\\CliTests.cs",
+              "RelativeToolTip": "tests\\CliTests.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-21T11:31:44.44Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "DijkstraTests.cs",
+              "DocumentMoniker": "D:\\Programming\\Practicum\\tests\\DijkstraTests.cs",
+              "RelativeDocumentMoniker": "tests\\DijkstraTests.cs",
+              "ToolTip": "D:\\Programming\\Practicum\\tests\\DijkstraTests.cs",
+              "RelativeToolTip": "tests\\DijkstraTests.cs",
+              "ViewState": "AgIAAOwAAAAAAAAAAAAiwO8AAAAQAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-21T11:29:43.151Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
+              "Title": "README.md",
+              "DocumentMoniker": "D:\\Programming\\Practicum\\Project_C#\\README.md",
+              "RelativeDocumentMoniker": "Project_C#\\README.md",
+              "ToolTip": "D:\\Programming\\Practicum\\Project_C#\\README.md",
+              "RelativeToolTip": "Project_C#\\README.md",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA4AAAASAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001818|",
+              "WhenOpened": "2026-12-17T13:48:05.331Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 15,
               "Title": "Project_C#.csproj",
-              "DocumentMoniker": "D:\\Programming\\Project_C#\\Project_C#\\Project_C#.csproj",
+              "DocumentMoniker": "D:\\Programming\\Practicum\\Project_C#\\Project_C#.csproj",
               "RelativeDocumentMoniker": "Project_C#\\Project_C#.csproj",
-              "ToolTip": "D:\\Programming\\Project_C#\\Project_C#\\Project_C#.csproj",
+              "ToolTip": "D:\\Programming\\Practicum\\Project_C#\\Project_C#.csproj",
               "RelativeToolTip": "Project_C#\\Project_C#.csproj",
               "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
-              "WhenOpened": "2026-12-17T13:29:57.498Z"
+              "WhenOpened": "2026-12-17T13:29:57.498Z",
+              "EditorCaption": ""
             }
           ]
         }

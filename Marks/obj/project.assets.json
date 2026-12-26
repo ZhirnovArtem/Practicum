@@ -1265,11 +1265,11 @@
   "project": {
     "version": "1.0.0",
     "restore": {
-      "projectUniqueName": "D:\\Programming\\Project_C#\\Marks\\Marks.csproj",
+      "projectUniqueName": "D:\\Programming\\Practicum\\Marks\\Marks.csproj",
       "projectName": "Marks",
-      "projectPath": "D:\\Programming\\Project_C#\\Marks\\Marks.csproj",
+      "projectPath": "D:\\Programming\\Practicum\\Marks\\Marks.csproj",
       "packagesPath": "C:\\Users\\user\\.nuget\\packages\\",
-      "outputPath": "D:\\Programming\\Project_C#\\Marks\\obj\\",
+      "outputPath": "D:\\Programming\\Practicum\\Marks\\obj\\",
       "projectStyle": "PackageReference",
       "fallbackFolders": [
         "D:\\Programming\\VisualSDK\\NuGetPackages"
@@ -1292,8 +1292,8 @@
           "framework": "net10.0",
           "targetAlias": "net10.0",
           "projectReferences": {
-            "D:\\Programming\\Project_C#\\Project_C#\\Project_C#.csproj": {
-              "projectPath": "D:\\Programming\\Project_C#\\Project_C#\\Project_C#.csproj"
+            "D:\\Programming\\Practicum\\Project_C#\\Project_C#.csproj": {
+              "projectPath": "D:\\Programming\\Practicum\\Project_C#\\Project_C#.csproj"
             }
           }
         }

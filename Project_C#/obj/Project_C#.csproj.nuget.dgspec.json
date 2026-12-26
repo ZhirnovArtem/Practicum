@@ -1,17 +1,17 @@
 {
   "format": 1,
   "restore": {
-    "D:\\Programming\\Project_C#\\Project_C#\\Project_C#.csproj": {}
+    "D:\\Programming\\Practicum\\Project_C#\\Project_C#.csproj": {}
   },
   "projects": {
-    "D:\\Programming\\Project_C#\\Project_C#\\Project_C#.csproj": {
+    "D:\\Programming\\Practicum\\Project_C#\\Project_C#.csproj": {
       "version": "1.0.0",
       "restore": {
-        "projectUniqueName": "D:\\Programming\\Project_C#\\Project_C#\\Project_C#.csproj",
+        "projectUniqueName": "D:\\Programming\\Practicum\\Project_C#\\Project_C#.csproj",
         "projectName": "Project_C#",
-        "projectPath": "D:\\Programming\\Project_C#\\Project_C#\\Project_C#.csproj",
+        "projectPath": "D:\\Programming\\Practicum\\Project_C#\\Project_C#.csproj",
         "packagesPath": "C:\\Users\\user\\.nuget\\packages\\",
-        "outputPath": "D:\\Programming\\Project_C#\\Project_C#\\obj\\",
+        "outputPath": "D:\\Programming\\Practicum\\Project_C#\\obj\\",
         "projectStyle": "PackageReference",
         "fallbackFolders": [
           "D:\\Programming\\VisualSDK\\NuGetPackages"
